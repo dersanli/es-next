@@ -1,0 +1,89 @@
+[
+  {
+    "userId": "1",
+    "regions": [
+      {
+        "name": "North America",
+        "cities": [
+          {
+            "name": "New York",
+            "products": [
+              { "name": "Widget A", "revenue": 50000, "units": 120 },
+              { "name": "Widget B", "revenue": 30000, "units": 80 },
+              { "name": "Gadget X", "revenue": 15000, "units": 45 }
+            ]
+          },
+          {
+            "name": "San Francisco",
+            "products": [
+              { "name": "Widget A", "revenue": 35000, "units": 90 },
+              { "name": "Gadget X", "revenue": 22000, "units": 60 }
+            ]
+          },
+          {
+            "name": "Chicago",
+            "products": [
+              { "name": "Widget B", "revenue": 18000, "units": 50 },
+              { "name": "Gadget X", "revenue": 8000, "units": 25 }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Europe",
+        "cities": [
+          {
+            "name": "London",
+            "products": [
+              { "name": "Widget A", "revenue": 40000, "units": 100 },
+              { "name": "Gadget Z", "revenue": 12000, "units": 30 }
+            ]
+          },
+          {
+            "name": "Berlin",
+            "products": [
+              { "name": "Widget B", "revenue": 25000, "units": 65 },
+              { "name": "Gadget Z", "revenue": 9000, "units": 20 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "userId": "2",
+    "regions": [
+      {
+        "name": "Asia Pacific",
+        "cities": [
+          {
+            "name": "Tokyo",
+            "products": [
+              { "name": "Widget A", "revenue": 60000, "units": 150 },
+              { "name": "Widget C", "revenue": 20000, "units": 55 }
+            ]
+          },
+          {
+            "name": "Singapore",
+            "products": [
+              { "name": "Widget C", "revenue": 28000, "units": 70 },
+              { "name": "Gadget X", "revenue": 14000, "units": 35 }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "South America",
+        "cities": [
+          {
+            "name": "São Paulo",
+            "products": [
+              { "name": "Widget A", "revenue": 22000, "units": 60 },
+              { "name": "Widget B", "revenue": 15000, "units": 40 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
